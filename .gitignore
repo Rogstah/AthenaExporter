@@ -1,0 +1,9 @@
+.vs/
+*.user
+*.suo
+/AthenaExporter/bin/
+/AthenaExporter/obj/
+/CUE4Parse/bin/
+/CUE4Parse/obj/
+/CUE4Parse-Conversion/bin/
+/CUE4Parse-Conversion/obj/
